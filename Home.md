@@ -6,4 +6,4 @@
 #### [Okan Yıldız](https://github.com/StaRan17) - 201811068
 ## CONTENTS
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1UYCTfKCMhwT_Y9e3o6fmexON30OPWAV-/edit?usp=sharing&ouid=106831869885016749542&rtpof=true&sd=true)
-* Literature Review
+* [Literature Review](https://docs.google.com/document/d/1YiMiE7ZVtJ-gA04gozjJYvhQLdkdoLTD/edit?usp=sharing&ouid=106831869885016749542&rtpof=true&sd=true)
