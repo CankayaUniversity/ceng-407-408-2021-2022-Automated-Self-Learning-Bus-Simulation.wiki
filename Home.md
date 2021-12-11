@@ -7,3 +7,4 @@
 ## CONTENTS
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1UYCTfKCMhwT_Y9e3o6fmexON30OPWAV-/edit?usp=sharing&ouid=106831869885016749542&rtpof=true&sd=true)
 * [Literature Review](https://docs.google.com/document/d/1YiMiE7ZVtJ-gA04gozjJYvhQLdkdoLTD/edit?usp=sharing&ouid=106831869885016749542&rtpof=true&sd=true)
+* [SRS](https://docs.google.com/document/d/1DiSqcBsZb4tF4leYaIr-YOSuKcG7DA2nH37D6iTPFZE/edit#heading=h.gjdgxs)
