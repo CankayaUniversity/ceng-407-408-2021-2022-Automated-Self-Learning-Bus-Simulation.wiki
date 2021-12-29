@@ -18,7 +18,7 @@ This project aims to create a self-driving bus that learns and adapts to the roa
 | Passenger  | Person or persons using the Automated Self-Learning Bus to travel between specific bus stops  |
 | Bus Stop  | Predetermined places where passengers can perform their get-off and get-on functions  |
 |​Autonomous Driving | An autonomous car is a vehicle capable of sensing its environment and operating without human involvement |
-| SRS  ​| Software Requirements Specification  |
+| SDD  ​| Software Design Document   |
 | ML  ​| Machine Learning |
 | CPU ​| Central Process Unit |
 
