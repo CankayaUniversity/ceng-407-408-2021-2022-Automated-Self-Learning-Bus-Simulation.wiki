@@ -28,7 +28,7 @@ Section "TBD" describes the problem and details the design of this project along
 architecture. Section "TBD" displays and explains the block diagram of the system, which is
 designed according to use cases in SRS document.
 
-# 2. Design Overview
+# 2. System Architecture
 
 ## 2.1 Description of Problem
 
@@ -36,7 +36,10 @@ designed according to use cases in SRS document.
 
 ## 2.3 Architecture Design
 
-# 3.System Design
+### 2.3.1 Activity Diagram
+### 2.3.2 Dataflow Diagram
+### 2.3.3 Architecture Design
+
 
 
 
