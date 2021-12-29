@@ -75,7 +75,7 @@ In our project, we will use Unity Engine to test our code so we will need an env
 
 ## 3.1 Modelling Environment
 The development environment of this project is Unity3D and some tools such as Blender and Maya. We will also use some assets in the Unity Asset Store to increase the speed of game development, such as cars, houses, obstacles, maps, level design and other things. For lighting, particle effects, sound effects and animation, we will use the Unity game engine.
-We will use low-poly design as the theme of the Crashed Game Project because they all use as few polygons as possible to define the shape of the object. In low-polygon design, you can get performance at the same time due to details and polygons. We need excellent performance to better train our bus agents.
+We will use low-poly design as they all use as few polygons as possible to define the shape of the object. In low-polygon design, you can get performance at the same time due to details and polygons. We need excellent performance to better train our bus agents.
 
 
 
