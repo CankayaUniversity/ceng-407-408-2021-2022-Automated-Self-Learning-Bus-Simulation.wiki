@@ -38,7 +38,38 @@ designed according to use cases in SRS document.
 
 ### 2.3.1 Activity Diagram
 ### 2.3.2 Dataflow Diagram
-### 2.3.3 Architecture Design
+### 2.3.3 Architecture Design of Automated Self Learning Bus Simulation
+* Case: Start Program
+Overview User starts the simulation. Response The road is generated, bus starts its path, the sensors start and continues until simulation is ended.
+
+* Case: End Program
+Overview User ends the simulation. Response Simulation is ended, total distance travelled and number of bus stops achieved is given to user.
+
+* Case: Enviroment Controller
+Overview Sensors on the bus returns distance of objects that are in sensor range. Response Sensor data is given to the machine learning algorithm to decide the next response.
+
+* Case: Brake
+Overview Slows the bus down when an obstacle or a red light appears. Response When sensors detect an obstacle or a red light the bus starts slowing down to increase its time to reach the object.
+
+* Case: Accelerate
+Overview Increases the buses speed when sensors do not detect an obstacle. Response The bus starts to accelerate when the traffic light turns green or when an obstacle disapears from sensor range.
+
+* Case: Stop
+Overview Slows the bus down to stop. Response If the bus gets close to obstacle or a red light despite slowing down it is stopped until the reason is cleared.
+
+* Case: Red Light
+Overview Sensors detect a red light in front of the bus ands slows down. Response Slows the bus down when a red trafic light is seen in front of the bus and stops if the bus gets too close.
+
+* Case: Green Light
+Overview Sensors detect a greenlight in front of te bus. Response Increases the buses speed when an obstacle is cleared or the red light turns green.
+
+* Case: Bus Stop
+Overview Sensor detects a bus stop and changes route to it. Response Sensor detects a bus stop and changes route to stop on it.
+
+* Case: Road Outline
+Overview Sensors measure the distance to road boundries. Response Sensors measure the distance to road boundries andsteers away if too close.
+
+
 
 
 
