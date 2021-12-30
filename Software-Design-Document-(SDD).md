@@ -29,15 +29,16 @@ architecture. Section "TBD" displays and explains the block diagram of the syste
 designed according to use cases in SRS document.
 
 # 2. System Architecture
-
 ## 2.1 Description of Problem
+The average person spends 70 hours a year in traffic. We aim to prevent this, to save time for people and to cause less harm to the environment with minimum fuel consumption. In addition, we aim to prevent human errors and increase the safety of our passengers. If what we do in simulation is successful enough, it is very likely that we will see the results of this experience in the real world.
 
 ## 2.2 Technologies/Tools Used
+This simulation will be built on Unity Engine using Unity Engine ML Libraries[1]. C# language will be used as the programming language.
 
 ## 2.3 Architecture Design
-
 ### 2.3.1 Activity Diagram
 ### 2.3.2 Dataflow Diagram
+![](https://imgur.com/a/SsF9e70)
 ### 2.3.3 Architecture Design of Automated Self Learning Bus Simulation
 * Case: Start Program
 Overview User starts the simulation. Response The road is generated, bus starts its path, the sensors start and continues until simulation is ended.
@@ -81,7 +82,7 @@ We will use low-poly design as they all use as few polygons as possible to defin
 
 # References
 
-
+[1]- Unity-Technologies. (n.d.). Unity-Technologies/ML-Agents: Unity Machine Learning Agents Toolkit. GitHub. Retrieved December 29, 2021, from https://github.com/Unity-Technologies/ml-agents 
 
 
 
