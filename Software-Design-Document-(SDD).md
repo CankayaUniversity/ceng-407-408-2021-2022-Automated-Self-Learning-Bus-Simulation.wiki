@@ -37,6 +37,7 @@ This simulation will be built on Unity Engine using Unity Engine ML Libraries[1]
 
 ## 2.3 Architecture Design
 ### 2.3.1 Activity Diagram
+![Activity Diagram](https://freeimage.host/i/YMRFyv)
 ### 2.3.2 Dataflow Diagram
 [![Y1s0qQ.md.png](https://iili.io/Y1s0qQ.md.png)](https://freeimage.host/i/Y1s0qQ)
 ### 2.3.3 Architecture Design of Automated Self Learning Bus Simulation
