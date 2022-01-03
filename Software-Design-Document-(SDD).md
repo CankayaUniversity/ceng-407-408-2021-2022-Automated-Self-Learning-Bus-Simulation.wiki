@@ -22,11 +22,6 @@ This project aims to create a self-driving bus that learns and adapts to the roa
 | ML  ​| Machine Learning |
 | CPU ​| Central Process Unit |
 
-## 1.4 Overview of Document
-This section provides information about the contents of the rest of the document as follows:
-Section "TBD" describes the problem and details the design of this project along with the class
-architecture. Section "TBD" displays and explains the block diagram of the system, which is
-designed according to use cases in SRS document.
 
 # 2. System Architecture
 ## 2.1 Description of Problem
