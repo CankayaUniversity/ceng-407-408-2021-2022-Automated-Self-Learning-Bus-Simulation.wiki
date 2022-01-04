@@ -17,7 +17,7 @@ Self-driving buses must learn to travel effectively in cities in order to integr
 * In city simulation there will be cars moving in traffic, pedestrians walking on the pavement, and crossing in a three-dimensional observable way.
 * When we change the city in the simulation environment (the locations of the bus stops, the road map of the city, the flow of traffic, etc.) The bus will be able to quickly adapt to all these changes.
 
-#** 2. Previous Work Done**
+# 2. Previous Work Done
 ## 2.1. Self-Parking Car Simulation using Reinforcement Learning Approach for Moderate Complexity Parking Scenario
 Autonomous parking system is essential in reducing time for waiting to park in the parking spaces or looking for space, particularly in the smart city. We propose the auto-parking car simulation framework using proximal policy optimization for deep reinforcement learning in a moderately complex parking scenario which comprises basic and challenging zones for parking. Different configurations are explored including sparse and dense rewards combining with checkpoints, orientation reward and stay-in-collision punishment. It shows high success parking rate in a basic parking zone up to at more than 95%. For the more difficult parking zone, the model works better when each zone is trained separately.
 
