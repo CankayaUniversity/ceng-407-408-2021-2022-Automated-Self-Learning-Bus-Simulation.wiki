@@ -31,7 +31,7 @@ Recent outstanding progresses in artificial intelligence researches enable many 
 
 
 
-# 3 .Sample Scenario on Risks
+# 3. Sample Scenario on Risks
 As great as it sounds, vehicles like self-driving cars, buses, or even airplanes aren't completely foolproof. There are potential risks and challenges in Automated Self-Learning Bus Simulation that may arise from the environment, people, or the system. To make these problems more understandable, we can go through certain headings.
  
 ## Systemic Challenges
