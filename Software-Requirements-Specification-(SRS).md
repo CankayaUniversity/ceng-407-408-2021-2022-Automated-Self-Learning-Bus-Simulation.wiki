@@ -1,4 +1,4 @@
-**# 1.Introduction**
+# 1.Introduction
 
 ##  1.1 Purpose 
 The purpose of this document is to outline the requirements for the Autonomous Bus Simulation project. It will describe features, parameters and goals. Also it will lay out how we plan to develop the project. 
