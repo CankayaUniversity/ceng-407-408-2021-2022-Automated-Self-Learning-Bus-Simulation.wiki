@@ -8,5 +8,5 @@
 * [Project Work Plan](https://docs.google.com/spreadsheets/d/1UYCTfKCMhwT_Y9e3o6fmexON30OPWAV-/edit?usp=sharing&ouid=106831869885016749542&rtpof=true&sd=true)
 * [Literature Review](https://docs.google.com/document/d/1YiMiE7ZVtJ-gA04gozjJYvhQLdkdoLTD/edit?usp=sharing&ouid=106831869885016749542&rtpof=true&sd=true)
 * [SRS](https://docs.google.com/document/d/1DiSqcBsZb4tF4leYaIr-YOSuKcG7DA2nH37D6iTPFZE/edit?usp=sharing)
-
+* [SDD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/wiki/Software-Design-Document-(SDD))
 * [Website](https://cankayauniversity.github.io/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/)
