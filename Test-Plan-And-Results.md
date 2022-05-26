@@ -37,3 +37,48 @@ The vehicle will not be tested in traffic conditions along with different vehicl
 
 ## 3.2 Multiple City Conditions
 The vehicle will not be tested in more than one city, in a different traffic pattern from the main one, and in the traffic rules of different countries.
+
+# 4. Item Pass / Fail Criteria 
+The vehicle must proceed on the road following the traffic rules, stop at the bus stops and wait, find the bus stops in the city layout.
+
+## 4.1 Exit Criteria
+All of the planned test plans were executed.
+Must pass all high-priority and required medium-priority tests.
+
+# 5. References
+[1] GitHub. Retrieved May 26, 2022, from https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/wiki/Software-Requirements-Specification-(SRS) 
+[2] GitHub. Retrieved May 26, 2022, from https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/wiki/Software-Design-Document-(SDD) 
+
+# 6. Test Design Specifications
+## 6.1 Autonomous Driving (AD)
+### 6.1.1 Sub Features To Be Tested
+#### Ability To Progress On The Road (AD.APR)
+
+
+#### Ability To Progress In Own Lane (AD.APL)
+
+## 6.2 Bus Stop Statuses (BSS)
+### 6.2.1 Sub Features To Be Tested
+#### Stopping When You Arrive At The Bus Stop (BSS.SBS)
+
+#### Waiting At The Bus Stop (BSS.WBS)
+
+#### Moving From The Bus Stop (BSS.MBS)
+
+
+## 6.3 City and Wayfinding (CW)
+### 6.3.1 Sub Features To Be Tested
+#### Path Finding (CW.PF)
+
+#### Going To Bus Stops ( CW.GBS)
+
+# 7. Detailed Test Cases
+
+
+# 8. Test Results
+## 8.1 Individual Test Results
+
+## 8.2 Summary of Test Results
+
+## 8.3 Exit Criteria
+
