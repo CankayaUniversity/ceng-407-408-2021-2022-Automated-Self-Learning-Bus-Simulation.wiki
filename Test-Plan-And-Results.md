@@ -175,7 +175,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 1.5 min |
 | Dependency | 2.1.3 and 2.3.2 |
 | Setup | Set up and run the test simulation |
-| Procedure | Run unity and open the project <br> Adapt the algorithm in the CW.GBS.01 condition to the stops. <br> observe the optimal finding situation between two stops using the pathfinding algorithm in condition CW.GBS.01. |
+| Procedure | Run unity and open the project <br> Adapt the algorithm in the CW.GBS.01 condition to the stops. <br> Observe the optimal finding situation between two stops using the pathfinding algorithm in condition CW.GBS.01. |
 | Cleanup | Stop the simulation |
 
 
