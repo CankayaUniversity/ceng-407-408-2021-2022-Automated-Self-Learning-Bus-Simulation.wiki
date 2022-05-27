@@ -197,7 +197,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | ------| --------- | ------ | ----------- |
 | High | 6 | 6 |  |
 | Medium | 2 | 2 |  |
-| Low |  | 0 | 0 |
+| Low | 0 | 0 | 0 |
 | Total | 8 | 8 |  |
 
 ## 8.3 Exit Criteria
