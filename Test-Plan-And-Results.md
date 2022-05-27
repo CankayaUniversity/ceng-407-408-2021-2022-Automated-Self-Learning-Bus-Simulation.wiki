@@ -91,7 +91,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 5 sec |
 | Dependency | First Workable Version |
 | Setup | Set up and run the test simulation |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Train the vehicle to move on the road with a balance of gain and loss <br> Put the vehicle on any road and observe the first movement. |
 | Cleanup | Stop the simulation |
 
 |  |  |
@@ -103,7 +103,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 1 min  |
 | Dependency | 2.1.1  |
 | Setup | Set up and run the test simulation  |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Add road structure and other environmental factors <br> Train the agent on this system <br> Observe your vehicle on the road in a small city environment |
 | Cleanup | Stop the simulation  |
 
 |  |  |
@@ -115,7 +115,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 1.5 min  |
 | Dependency | 2.1.1 and 2.1.2  |
 | Setup | Set up and run the test simulation  |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Add lines to the test environment performed with AD.APR.01 and train the vehicle. <br> Add lines to the test environment on AD.APL.01 and observe the behavior of the vehicle. |
 | Cleanup | Stop the simulationn  |
 
 |  |  |
@@ -127,7 +127,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 20 sec |
 | Dependency | 2.1.3  |
 | Setup | Set up and run the test simulation  |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Add a bus stop to the route, edit and retrain the agent's gain-loss balance. <br> Add a bus stop to the route and observe the movements of the vehicle. |
 | Cleanup | Stop the simulation  |
 
 |  |  |
@@ -139,7 +139,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 20 sec |
 | Dependency | 2.2.1  |
 | Setup | Set up and run the test simulation  |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Train the vehicle by making a loss if it does not stop at the bus stop for a certain period of time. <br> Perform the same test as in case BSS.MBS.01 |
 | Cleanup | Stop the simulation |
 
 |  |  |
@@ -151,7 +151,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 10 sec |
 | Dependency | 2.2.2 |
 | Setup | Set up and run the test simulation |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Train the car by making a loss if it remains stationary at the bus stop. <br> Perform the same test as in case BSS.MBS.01 |
 | Cleanup | Stop the simulation |
 
 |  |  |
@@ -163,7 +163,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 1.5 min |
 | Dependency | 2.3.1 |
 | Setup | Set up and run the test simulation |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Determine the mixed city layout and roads, and integrate the wayfinding algorithm with the agent. <br>  Observe the experiences of finding the optimal path between two routes in mixed city conditions. |
 | Cleanup | Stop the simulation |
 
 |  |  |
@@ -175,7 +175,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 | Estimated Time Needed | 1.5 min |
 | Dependency | 2.1.3 and 2.3.2 |
 | Setup | Set up and run the test simulation |
-| Procedure | First Workable Version <br>  <br>  <br> |
+| Procedure | Run unity and open the project <br> Adapt the algorithm in the CW.GBS.01 condition to the stops. <br> observe the optimal finding situation between two stops using the pathfinding algorithm in condition CW.GBS.01. |
 | Cleanup | Stop the simulation |
 
 
