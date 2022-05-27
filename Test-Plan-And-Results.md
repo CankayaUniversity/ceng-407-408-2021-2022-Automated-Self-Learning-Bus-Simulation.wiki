@@ -181,8 +181,24 @@ The vehicle must find the bus stops in the order determined by the user using th
 
 # 8. Test Results
 ## 8.1 Individual Test Results
+| TC_ID | Priority  | Result | Explanation |
+| ------| --------- | ------ | ----------- |
+| 2.1.1 | High  |  |  |
+| 2.1.2 | High  |  |  |
+| 2.1.3 | High  |  |  |
+| 2.2.1 | High  |  |  |
+| 2.2.2 | High  |  |  |
+| 2.2.3 | High |  |  |
+| 2.3.1 | Medium |  |  |
+| 2.3.2 | Medium |  |  |
 
 ## 8.2 Summary of Test Results
+| Priority  | Number of TCs | Executed | Passed |
+| ------| --------- | ------ | ----------- |
+| High | 6 | 6 |  |
+| Medium | 2 | 2 |  |
+| Low |  | 0 | 0 |
+| Total | 8 | 8 |  |
 
 ## 8.3 Exit Criteria
 
