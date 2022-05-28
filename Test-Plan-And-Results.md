@@ -158,10 +158,10 @@ The vehicle must find the bus stops in the order determined by the user using th
 | ------------- | ------------- |
 | TC_ID | CW.PF.01 |
 | Purpose | When the vehicle makes the necessary wait at the bus stop, it should move forward, not backward, following the rules. |
-| Requirements | 2.1.3 |
+| Requirements | 2.3.1 |
 | Priority | Medium |
 | Estimated Time Needed | 1.5 min |
-| Dependency | 2.3.1 |
+| Dependency | 2.1.3 |
 | Setup | Set up and run the test simulation |
 | Procedure | Run unity and open the project <br> Determine the mixed city layout and roads, and integrate the wayfinding algorithm with the agent. <br>  Observe the experiences of finding the optimal path between two routes in mixed city conditions. |
 | Cleanup | Stop the simulation |
@@ -183,19 +183,19 @@ The vehicle must find the bus stops in the order determined by the user using th
 ## 8.1 Individual Test Results
 | TC_ID | Priority  | Result | Explanation |
 | ------| --------- | ------ | ----------- |
-| 2.1.1 | High  |  |  |
-| 2.1.2 | High  |  |  |
-| 2.1.3 | High  |  |  |
-| 2.2.1 | High  |  |  |
-| 2.2.2 | High  |  |  |
-| 2.2.3 | High |  |  |
+| 2.1.1 | High  | Pass | The vehicle must not remain stationary under the initial condition. The vehicle should start its way with the first movement |
+| 2.1.2 | High  | Pass | The vehicle should proceed without leaving the road by processing the data it receives from the vehicle sensors and learning on its own with the ability to learn reinforcement |
+| 2.1.3 | High  | Pass | As the next step to the successful progress of the car on the road, it should be able to safely move on its own lane, observing traffic rules, without crossing to the opposite lane. You must turn in the lane at turns and on 4 roads |
+| 2.2.1 | High  | Pass | When the vehicle arrives at the bus stop, it must stop safely in order to pick up or drop off passengers |
+| 2.2.2 | High  | Pass | The vehicle must stand stationary at the bus stop for a certain period of time. It should not move forward, or backward |
+| 2.2.3 | High  | Pass | When the vehicle makes the necessary wait at the bus stop, it should move forward, not backward, following the rules |
 | 2.3.1 | Medium |  |  |
 | 2.3.2 | Medium |  |  |
 
 ## 8.2 Summary of Test Results
 | Priority  | Number of TCs | Executed | Passed |
 | ------| --------- | ------ | ----------- |
-| High | 6 | 6 |  |
+| High | 6 | 6 | 6 |
 | Medium | 2 | 2 |  |
 | Low | 0 | 0 | 0 |
 | Total | 8 | 8 |  |
