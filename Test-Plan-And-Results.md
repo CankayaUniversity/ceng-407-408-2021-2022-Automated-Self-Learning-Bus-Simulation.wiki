@@ -15,6 +15,7 @@ This document covers the test plan of use cases, test design features and test s
 | ------------- | ------------- |
 | Bus Stop  | Predetermined places where passengers can perform their get-off and get-on functions  |
 |​Autonomous Driving | An autonomous car is a vehicle capable of sensing its environment and operating without human involvement |
+| SRS ​ | Software Requirements Specification |
 | SDD  ​| Software Design Document   |
 | ML  ​| Machine Learning |
 | CPU ​| Central Process Unit |
