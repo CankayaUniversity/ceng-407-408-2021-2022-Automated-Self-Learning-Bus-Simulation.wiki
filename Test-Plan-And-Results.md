@@ -158,7 +158,7 @@ The vehicle must find the bus stops in the order determined by the user using th
 |  |  |
 | ------------- | ------------- |
 | TC_ID | CW.PF.01 |
-| Purpose | When the vehicle makes the necessary wait at the bus stop, it should move forward, not backward, following the rules. |
+| Purpose | The vehicle must find the most optimal path between it and the destination using the pathfinding algorithm. |
 | Requirements | 2.3.1 |
 | Priority | Medium |
 | Estimated Time Needed | 1.5 min |
@@ -170,13 +170,13 @@ The vehicle must find the bus stops in the order determined by the user using th
 |  |  |
 | ------------- | ------------- |
 | TC_ID | CW.GBS.01 |
-| Purpose | When the vehicle makes the necessary wait at the bus stop, it should move forward, not backward, following the rules. |
+| Purpose | The vehicle must find the optimal route between bus stops using the pathfinding algorithm. |
 | Requirements | 2.3.2  |
 | Priority | Medium |
 | Estimated Time Needed | 1.5 min |
 | Dependency | 2.1.3 and 2.3.2 |
 | Setup | Set up and run the test simulation |
-| Procedure | Run unity and open the project <br> Adapt the algorithm in the CW.GBS.01 condition to the stops. <br> Observe the optimal finding situation between two stops using the pathfinding algorithm in condition CW.GBS.01. |
+| Procedure | Run unity and open the project <br> Adapt the algorithm in the CW.GBS.01 conditions to the stops. <br> Observe the optimal finding situation between two stops using the pathfinding algorithm in condition CW.GBS.01. |
 | Cleanup | Stop the simulation |
 
 
@@ -190,16 +190,21 @@ The vehicle must find the bus stops in the order determined by the user using th
 | 2.2.1 | High  | Pass | When the vehicle arrives at the bus stop, it must stop safely in order to pick up or drop off passengers |
 | 2.2.2 | High  | Pass | The vehicle must stand stationary at the bus stop for a certain period of time. It should not move forward, or backward |
 | 2.2.3 | High  | Pass | When the vehicle makes the necessary wait at the bus stop, it should move forward, not backward, following the rules |
-| 2.3.1 | Medium |  |  |
-| 2.3.2 | Medium |  |  |
+| 2.3.1 | Medium | Pass | The vehicle must find the most optimal path between it and the destination using the pathfinding algorithm. |
+| 2.3.2 | Medium | Pass | The vehicle must find the optimal route between bus stops using the pathfinding algorithm. |
 
 ## 8.2 Summary of Test Results
 | Priority  | Number of TCs | Executed | Passed |
 | ------| --------- | ------ | ----------- |
 | High | 6 | 6 | 6 |
-| Medium | 2 | 2 |  |
+| Medium | 2 | 2 | 2 |
 | Low | 0 | 0 | 0 |
-| Total | 8 | 8 |  |
+| Total | 8 | 8 | 8 |
 
 ## 8.3 Exit Criteria
+
+| Criteria | Met or Not |
+| ------| --------- |
+| All test cases are executed | Met |
+| All High and Medium Priority test cases passed | Met |
 
