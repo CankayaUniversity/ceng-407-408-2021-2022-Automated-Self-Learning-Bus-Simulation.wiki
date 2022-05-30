@@ -54,12 +54,6 @@ Overview Increases the buses speed when sensors do not detect an obstacle. Respo
 * Case: Stop
 Overview Slows the bus down to stop. Response If the bus gets close to obstacle or a red light despite slowing down it is stopped until the reason is cleared.
 
-* Case: Red Light
-Overview Sensors detect a red light in front of the bus ands slows down. Response Slows the bus down when a red trafic light is seen in front of the bus and stops if the bus gets too close.
-
-* Case: Green Light
-Overview Sensors detect a greenlight in front of te bus. Response Increases the buses speed when an obstacle is cleared or the red light turns green.
-
 * Case: Bus Stop
 Overview Sensor detects a bus stop and changes route to it. Response Sensor detects a bus stop and changes route to stop on it.
 
