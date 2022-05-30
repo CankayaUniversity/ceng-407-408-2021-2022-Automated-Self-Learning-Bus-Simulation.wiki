@@ -43,8 +43,6 @@ There are no external communications interface requirements.
 |​ Environment Controller | Checks sensors to estimate distance with the environment|
 | Brake  ​| Slows down the bus |
 | Accelerate  ​| Increases the speed of the bus |
-| Red Light ​| Traffic light with red light on |																																				
-| Green Light| Traffic light with green light on |	
 | Bus Stop  ​| Bus stop in sensor range |	
 | Road Outline ​| Guides bus to stay within the road limits |	
 
@@ -78,22 +76,12 @@ The bus starts to accelerate when the traffic light turns green or when an obsta
 Slows the bus down to stop.
 **Response**
 If the bus gets close to obstacle or a red light despite slowing down it is stopped until the reason is cleared.
-### 3.2.1.7 Case: Red Light
-**Overview**
-Sensors detect a red light in front of the bus ands slows down.
-**Response**
-Slows the bus down when a red trafic light is seen in front of the bus and stops if the bus gets too close.
-### 3.2.1.8 Case: Green Light
-**Overview**
-Sensors detect a greenlight in front of te bus.
-**Response**
-Increases the buses speed when an obstacle is cleared or the red light turns green.
-### 3.2.1.9 Case: Bus Stop
+### 3.2.1.7 Case: Bus Stop
 **Overview**
 Sensor detects a bus stop and changes route to it.
 **Response**
 Sensor detects a bus stop and changes route to stop on it.
-### 3.2.1.10 Case: Road Outline
+### 3.2.1.8 Case: Road Outline
 **Overview**
 Sensors measure the distance to road boundries.
 **Response**
