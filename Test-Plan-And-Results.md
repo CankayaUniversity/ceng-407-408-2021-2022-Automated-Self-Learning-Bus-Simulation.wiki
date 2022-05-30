@@ -47,7 +47,7 @@ All of the planned test plans were executed.
 Must pass all high-priority and required medium-priority tests.
 
 # 5. References
-[1] GitHub. Retrieved May 26, 2022, from https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/wiki/Software-Requirements-Specification-(SRS) 
+[1] GitHub. Retrieved May 26, 2022, from https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/wiki/Software-Requirements-Specification-(SRS) <br>
 [2] GitHub. Retrieved May 26, 2022, from https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/wiki/Software-Design-Document-(SDD) 
 
 # 6. Test Design Specifications
