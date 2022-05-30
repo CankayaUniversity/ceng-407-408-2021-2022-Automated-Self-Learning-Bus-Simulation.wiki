@@ -207,5 +207,6 @@ The vehicle must find the bus stops in the order determined by the user using th
 | ------| --------- |
 | All test cases are executed | Met |
 | All High and Medium Priority test cases passed | Met |
+
 We have implemented the test cases given in the table above. All test cases have passed. The software development process is successfully completed on the estimated time schedule. Therefore, the exit criteria are met.
 
