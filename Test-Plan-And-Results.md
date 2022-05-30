@@ -5,7 +5,7 @@
 | V1.0 | First Workable Version  | 26 May 2022 |
 
 ## 1.2 Overview
-This project aims to create a self-driving bus that learns and adapts to the road conditions. The usage status of the system was described in the SRS document. The system will be tested in different environments according to these characteristics.
+This project aims to create a self-driving bus that learns and adapts to the road conditions. The usage status of the system was described in the SRS and SDD document. The system will be tested in different environments according to these characteristics.
 
 ## 1.3 Scope
 This document covers the test plan of use cases, test design features and test scenarios corresponding to the test plan.
