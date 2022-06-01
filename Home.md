@@ -10,4 +10,6 @@
 * [SRS](https://docs.google.com/document/d/1DiSqcBsZb4tF4leYaIr-YOSuKcG7DA2nH37D6iTPFZE/edit?usp=sharing)
 * [SDD](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/wiki/Software-Design-Document-(SDD))
 * [Website](https://cankayauniversity.github.io/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/)
-* [Project Report](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/blob/main/Autonomous%20Bus%20Simulation%20Project%20Report.pdf)
+* [Project Report(407)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/blob/main/Autonomous%20Bus%20Simulation%20Project%20Report.pdf)
+* [Project Report(408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/blob/main/Autonomous%20Bus%20Simulation%20Project%20408%20Report.pdf)
+
