@@ -12,4 +12,6 @@
 * [Website](https://cankayauniversity.github.io/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/)
 * [Project Report(407)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/blob/main/Autonomous%20Bus%20Simulation%20Project%20Report.pdf)
 * [Project Report(408)](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/blob/main/Autonomous%20Bus%20Simulation%20Project%20408%20Report.pdf)
+* [User Manual](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/blob/main/USER%20MANUAL.md)
+* [Project Poster](https://github.com/CankayaUniversity/ceng-407-408-2021-2022-Automated-Self-Learning-Bus-Simulation/blob/main/Project_Poster.pdf)
 
